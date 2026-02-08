@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<link rel="manifest" href="manifest.webmanifest"/>
+<link rel="stylesheet" href="styles.css"/>
+<title>APPCC</title>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">Inicio</a>
+  </nav>
+</header>
+<div class="container">
+  <h1>APPCC — v5.1.1</h1>
+  <div class="card">
+    <p>PDF corporativo con QR real al pie: <code>https://decalalimentaria.com/app/</code></p>
+    <button class="btn" id="btn-pdf">Generar PDF corporativo (demo)</button>
+  </div>
+  <div class="card">
+    <h2>Equipos</h2>
+    <table class="table"><thead><tr><th>Equipo</th><th>Rango</th><th>Valor</th><th>Estado</th></tr></thead><tbody id="equipos-body"></tbody></table>
+  </div>
+</div>
+<footer>© 2026 DECAL ALIMENTARIA · Prototipo APPCC v5.1.1</footer>
+<script src="app.js"></script>
+<script>
+  document.getElementById('btn-pdf').onclick = function(){ exportRegistrosPDFFiltered(st().activo, null, null); };
+</script>
+</body>
+</html>

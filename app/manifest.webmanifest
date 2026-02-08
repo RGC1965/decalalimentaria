@@ -1,0 +1,9 @@
+{
+  "name": "Autocontrol APPCC",
+  "short_name": "APPCC",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0b6efd",
+  "theme_color": "#0b6efd",
+  "icons": []
+}
